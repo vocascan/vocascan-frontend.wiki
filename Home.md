@@ -1,0 +1,3 @@
+Welcome to the Vocascan wiki!
+
+Coming soon...
